@@ -1,0 +1,19 @@
+{
+  "name": "costco-atc-bot",
+  "version": "1.0.0",
+  "description": "Costco Canada Pokémon ATC bot — multi-account, Playwright + Discord",
+  "main": "atc.js",
+  "scripts": {
+    "start": "node atc.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0",
+    "playwright": "^1.43.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

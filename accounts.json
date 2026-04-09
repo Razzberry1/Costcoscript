@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Account 1",
+    "cookiesFile": "cookies/account1.json",
+    "proxyUrl": "http://user1:pass1@proxy-host-1:port",
+    "quantity": 1
+  },
+  {
+    "name": "Account 2",
+    "cookiesFile": "cookies/account2.json",
+    "proxyUrl": "http://user2:pass2@proxy-host-2:port",
+    "quantity": 1
+  },
+  {
+    "name": "Account 3",
+    "cookiesFile": "cookies/account3.json",
+    "proxyUrl": null,
+    "quantity": 1
+  }
+]
